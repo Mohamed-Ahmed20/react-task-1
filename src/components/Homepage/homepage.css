@@ -1,0 +1,281 @@
+
+.home-page{
+    height:700px;
+    background:linear-gradient(to right, #4248bd , #2b6cd4);
+    display:flex;
+}
+.home-page .photo img{
+    width:100%;
+    height:600px;
+    margin-left:70px;
+    margin-top:50px;
+}
+.home-page .content{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:start;
+    height:100%;
+    color:white;
+    gap:20px;
+    padding-left:200px;
+    width:620px;
+    
+}
+.home-page .content .f{
+    display:flex;
+}
+.home-page .content .f .sec{
+    color: orange;
+    margin-left:4px;
+}
+
+.home-page .content p{
+    font-size:20px;
+    font-weight:bold;
+    text-transform:capitalize;
+}
+.home-page .content h1{
+    font-size:50px;
+    font-weight:bold;
+}
+.home-page .content .free{
+    display:flex;
+    gap:10px;
+}
+.home-page .content .free a{
+    text-decoration:underline;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+.home-page .content .b{
+    display:flex;
+    gap:50px;
+}
+.home-page .content .b button{
+    padding:8px 30px;
+    font-size:15px;
+    font-weight:bold;
+    border-radius:8px;
+    border:none;
+    cursor:pointer;
+    color:white;
+    background-color:orange;
+    transition:all 0.3s;
+}
+.home-page .content .b button:hover{
+    color:blue;
+    background-color:white;
+}
+.home-page .content .b .price{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+.home-page.content .b .price span{
+    font-size:17px;
+    font-weight:bold;
+    color:orange;
+
+}
+
+/* اللابتوب الصغير */
+@media (max-width: 1280px) {
+    .home-page {
+        height: 620px;
+    }
+
+    .home-page .photo img {
+        height: 520px;
+        margin-left: 40px;
+        margin-top: 50px;
+    }
+
+    .home-page .content {
+        padding-left: 110px;
+        width: 540px;
+        gap: 18px;
+    }
+
+    .home-page .content h1 {
+        font-size: 42px;
+    }
+
+    .home-page .content p,
+    .home-page .content .free a {
+        font-size: 18px;
+    }
+
+    .home-page .content .b {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .home-page {
+        height: auto;
+        min-height: 550px;
+        padding: 40px 25px;
+        align-items: center;
+    }
+
+    .home-page .photo img {
+        height: 420px;
+        margin-left: 15px;
+        margin-top: 0;
+        object-fit: contain;
+    }
+
+    .home-page .content {
+        padding-left: 45px;
+        width: 55%;
+        gap: 16px;
+    }
+
+    .home-page .content h1 {
+        font-size: 36px;
+    }
+
+    .home-page .content p,
+    .home-page .content .free a {
+        font-size: 17px;
+    }
+
+    .home-page .content .b {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 900px) {
+    .home-page {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .home-page .photo {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .home-page .photo img {
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+        margin-left: 0;
+        margin-top: 0;
+    }
+
+    .home-page .content {
+        padding-left: 0;
+        width: 100%;
+        max-width: 600px;
+        height: auto;
+        gap: 15px;
+    }
+
+    .home-page .content h1 {
+        font-size: 32px;
+    }
+
+    .home-page .content p,
+    .home-page .content .free a {
+        font-size: 16px;
+    }
+
+    .home-page .content .b {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .home-page {
+        padding: 30px 16px;
+        gap: 25px;
+    }
+
+    .home-page .photo img {
+        max-width: 360px;
+    }
+
+    .home-page .content {
+        gap: 14px;
+    }
+
+    .home-page .content .f {
+        flex-wrap: wrap;
+    }
+
+    .home-page .content h1 {
+        font-size: 28px;
+    }
+
+    .home-page .content p,
+    .home-page .content .free a {
+        font-size: 15px;
+    }
+
+    .home-page .content .free {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .home-page .content .b {
+        gap: 16px;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .home-page .content .b button {
+        padding: 8px 22px;
+        font-size: 14px;
+    }
+
+    .home-page.content .b .price span {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-page {
+        padding: 24px 12px;
+        gap: 20px;
+    }
+
+    .home-page .photo img {
+        max-width: 280px;
+    }
+
+    .home-page .content {
+        gap: 12px;
+    }
+
+    .home-page .content h1 {
+        font-size: 24px;
+    }
+
+    .home-page .content p,
+    .home-page .content .free a {
+        font-size: 14px;
+    }
+
+    .home-page .content .b {
+        gap: 12px;
+    }
+
+    .home-page .content .b button {
+        padding: 8px 18px;
+        font-size: 13px;
+    }
+
+    .home-page .content .b .price {
+        gap: 6px;
+    }
+
+    .home-page.content .b .price span {
+        font-size: 14px;
+    }
+}
